@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Particle Portfolio | Cerilo Baltazar</title>
+    
+    <!-- Fontes do Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Mono:wght@300;400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Nosso CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon (opcional, vamos criar depois) -->
+    <!-- <link rel="icon" type="image/x-icon" href="assets/favicon.ico"> -->
+</head>
+<body>
+    <!-- Canvas para as partículas -->
+    <canvas id="particle-canvas"></canvas>
+    
+    <!-- Overlay escuro para melhor contraste -->
+    <div class="overlay"></div>
+    
+    <!-- Container principal -->
+    <div class="container">
+        <!-- Cabeçalho/Navegação -->
+        <header class="header">
+            <nav class="navbar">
+                <div class="logo">
+                    <i class="fas fa-code"></i>
+                    <span>DevPortfolio</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link active">Início</a></li>
+                    <li><a href="#projects" class="nav-link">Projetos</a></li>
+                    <li><a href="#about" class="nav-link">Sobre</a></li>
+                    <li><a href="#skills" class="nav-link">Habilidades</a></li>
+                    <li><a href="#contact" class="nav-link">Contato</a></li>
+                </ul>
+                <div class="theme-toggle">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </div>
+                <button class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </header>
+        
+        <!-- Seção Principal -->
+        <main>
+            <section id="home" class="hero active-section">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="gradient-text">Olá, eu sou</span><br>
+                        <span class="typing-text" id="typing-element"></span>
+                    </h1>
+                    <p class="hero-subtitle">Desenvolvedor Full Stack & Criador de Soluções Digitais</p>
+                    <p class="hero-description">
+                        Transformo ideias em realidade através de código. Especializado em criar experiências web interativas e performáticas.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fas fa-rocket"></i> Ver Projetos
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fas fa-envelope"></i> Contato
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-count="15">0</span>
+                        <span class="stat-label">Projetos</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="8">0</span>
+                        <span class="stat-label">Tecnologias</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="3">0</span>
+                        <span class="stat-label">Anos Exp</span>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Seção Projetos -->
+            <section id="projects" class="projects">
+                <h2 class="section-title">Meus <span class="highlight">Projetos</span></h2>
+                <div class="projects-grid">
+                    <!-- Os projetos serão inseridos via JavaScript -->
+                </div>
+            </section>
+            
+            <!-- Seção Habilidades -->
+            <section id="skills" class="skills">
+                <h2 class="section-title">Minhas <span class="highlight">Habilidades</span></h2>
+                <div class="skills-container">
+                    <!-- As habilidades serão inseridas via JavaScript -->
+                </div>
+            </section>
+            
+            <!-- Seção Sobre -->
+            <section id="about" class="about">
+                <h2 class="section-title">Sobre <span class="highlight">Mim</span></h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Desenvolvedor apaixonado por criar soluções inovadoras e eficientes. Com experiência em diversas tecnologias web, sempre buscando aprender e aplicar as melhores práticas de desenvolvimento.</p>
+                        <p>Meu foco é criar experiências digitais que sejam não apenas funcionais, mas também memoráveis e intuitivas para os usuários.</p>
+                    </div>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <i class="fas fa-user"></i>
+                            <span><strong>Nome:</strong> Cerilo Baltazar</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span><strong>Localização:</strong> Luanda, Angola</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <span><strong>Email:</strong> cirilobaltazar123@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fab fa-github"></i>
+                            <span><strong>GitHub:</strong> @cirilo442</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Seção Contato -->
+            <section id="contact" class="contact">
+                <h2 class="section-title">Entre em <span class="highlight">Contato</span></h2>
+                <div class="contact-container">
+                    <form class="contact-form" action="https://formsubmit.co/cirilobaltazar123@gmail.com" method="POST">
+    <!-- Input oculto para redirecionamento após envio -->
+    <input type="hidden" name="_next" value="file:///C:/Users/JOSEFA%20PIEDADE/Music/particle-portfolio/obrigado.html">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_subject" value="Nova mensagem do portfólio!">
+    <input type="text" name="_honey" style="display:none">
+    
+    <div class="form-group">
+        <input type="text" name="name" placeholder="Seu Nome" required>
+    </div>
+    <div class="form-group">
+        <input type="email" name="email" placeholder="Seu Email" required>
+    </div>
+    <div class="form-group">
+        <textarea name="message" placeholder="Sua Mensagem" rows="5" required></textarea>
+    </div>
+    
+    <!-- Template personalizado para o email -->
+    <input type="hidden" name="_template" value="table">
+    
+    <button type="submit" class="btn btn-primary">
+        <i class="fas fa-paper-plane"></i> Enviar Mensagem
+    </button>
+</form>
+                    <div class="contact-links">
+                        <a href="https://github.com/cirilo442" class="contact-link" target="_blank">
+                        <i class="fab fa-github"></i> @cirilo442
+                        </a>
+                    <a href="https://www.linkedin.com/in/cerilo-baltazar-260735302" class="contact-link" target="_blank">
+                         <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                        <a href="mailto:cirilobaltazar123@gmail.com" class="contact-link">
+                            <i class="fas fa-envelope"></i> cirilobaltazar123@gmail.com
+                    </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <!-- Rodapé -->
+        <footer class="footer">
+            <p>© <span id="current-year">2025</span> Particle Portfolio. Todos os direitos reservados.</p>
+            <p class="footer-note">Feito com <i class="fas fa-heart"></i> e muitas partículas</p>
+        </footer>
+    </div>
+    
+    <!-- Botão para voltar ao topo -->
+    <button class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+    
+    <!-- Nosso JavaScript -->
+    <script src="js/particles.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
